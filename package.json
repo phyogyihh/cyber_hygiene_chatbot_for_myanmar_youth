@@ -9,17 +9,19 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "react": "^19.2.0",
-    "react-dom": "^19.2.0",
     "@google/genai": "^1.30.0",
-    "recharts": "^3.4.1",
-    "react-markdown": "^10.1.0",
-    "express": "^5.1.0",
+    "bcryptjs": "^3.0.3",
     "cors": "^2.8.5",
     "dotenv": "^17.2.3",
-    "mongoose": "^9.0.2",
+    "express": "^5.1.0",
     "jsonwebtoken": "^9.0.3",
-    "bcryptjs": "^3.0.3"
+    "mongoose": "^9.0.2",
+    "ollama": "^0.6.3",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-markdown": "^10.1.0",
+    "recharts": "^3.4.1",
+    "translate-google-api": "^1.0.4"
   },
   "devDependencies": {
     "@types/node": "^22.14.0",

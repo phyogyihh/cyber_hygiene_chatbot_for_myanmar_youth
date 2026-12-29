@@ -1,0 +1,194 @@
+/* prose.css - Typography styles for markdown content */
+
+.prose {
+  color: var(--color-slate-700);
+  max-width: 65ch;
+}
+
+.dark .prose {
+  color: var(--color-slate-300);
+}
+
+.prose-sm {
+  font-size: 0.875rem;
+  line-height: 1.7142857;
+}
+
+.prose-sm p {
+  margin-top: 0.75em;
+  margin-bottom: 0.75em;
+}
+
+.prose-sm strong {
+  font-weight: 600;
+}
+
+.prose-sm a {
+  color: var(--color-cyber-500);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 2px;
+}
+
+.prose-sm a:hover {
+  color: var(--color-cyber-600);
+}
+
+.prose-sm ul {
+  margin-top: 0.75em;
+  margin-bottom: 0.75em;
+  padding-left: 1.625em;
+}
+
+.prose-sm ol {
+  margin-top: 0.75em;
+  margin-bottom: 0.75em;
+  padding-left: 1.625em;
+}
+
+.prose-sm li {
+  margin-top: 0.25em;
+  margin-bottom: 0.25em;
+}
+
+.prose-sm code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.875em;
+  font-weight: 600;
+  background-color: var(--color-slate-100);
+  padding: 0.125em 0.25em;
+  border-radius: 0.25rem;
+}
+
+.dark .prose-sm code {
+  background-color: var(--color-slate-800);
+}
+
+.prose-sm pre {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.875em;
+  line-height: 1.7142857;
+  margin-top: 1.1428571em;
+  margin-bottom: 1.1428571em;
+  border-radius: 0.375rem;
+  padding: 0.8571429em 1.1428571em;
+  background-color: var(--color-slate-900);
+  color: var(--color-slate-100);
+  overflow-x: auto;
+}
+
+.prose-sm pre code {
+  background-color: transparent;
+  padding: 0;
+  font-weight: 400;
+  color: inherit;
+  font-size: inherit;
+  font-family: inherit;
+  line-height: inherit;
+}
+
+.prose-sm blockquote {
+  font-weight: 500;
+  font-style: italic;
+  color: var(--color-slate-700);
+  border-left-width: 0.25rem;
+  border-left-color: var(--color-slate-200);
+  quotes: "\201C""\201D""\2018""\2019";
+  margin-top: 1.1428571em;
+  margin-bottom: 1.1428571em;
+  padding-left: 1.1428571em;
+}
+
+.dark .prose-sm blockquote {
+  color: var(--color-slate-300);
+  border-left-color: var(--color-slate-600);
+}
+
+.prose-sm h1, .prose-sm h2, .prose-sm h3, .prose-sm h4 {
+  font-weight: 600;
+  margin-top: 1.5em;
+  margin-bottom: 0.5em;
+}
+
+.prose-sm h1 {
+  font-size: 1.4285714em;
+  line-height: 1.2;
+}
+
+.prose-sm h2 {
+  font-size: 1.2857143em;
+  line-height: 1.3333333;
+}
+
+.prose-sm h3 {
+  font-size: 1.1428571em;
+  line-height: 1.4;
+}
+
+.prose-sm h4 {
+  font-size: 1em;
+  line-height: 1.5714286;
+}
+
+.prose-sm img {
+  margin-top: 1.5em;
+  margin-bottom: 1.5em;
+}
+
+.prose-sm hr {
+  margin-top: 2.2857143em;
+  margin-bottom: 2.2857143em;
+  border-color: var(--color-slate-200);
+  border-top-width: 1px;
+}
+
+.dark .prose-sm hr {
+  border-color: var(--color-slate-600);
+}
+
+.prose-invert {
+  color: white;
+}
+
+.prose-invert a {
+  color: #93c5fd;
+}
+
+.prose-invert strong {
+  color: white;
+}
+
+.prose-invert code {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: white;
+}
+
+.prose-invert pre {
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+.prose-invert blockquote {
+  color: rgba(255, 255, 255, 0.8);
+  border-left-color: rgba(255, 255, 255, 0.2);
+}
+
+.prose-invert hr {
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+.dark .prose-invert {
+  color: var(--color-slate-100);
+}
+
+.dark .prose-invert a {
+  color: #60a5fa;
+}
+
+.dark .prose-invert strong {
+  color: var(--color-slate-100);
+}
+
+.dark .prose-invert code {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: var(--color-slate-100);
+}

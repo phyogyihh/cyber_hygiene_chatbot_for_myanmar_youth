@@ -28,16 +28,21 @@ export const Auth: React.FC<AuthProps> = ({ onLogin }) => {
       } else {
         // အကောင့်ဝင်ရန် (Login) Backend ကို လှမ်းခေါ်ခြင်း
         data = await api.login({ email, password });
+        
       }
       
       // Backend က ပြန်ပေးတဲ့ User နဲ့ Token ကို App ဆီ ပြန်ပို့ခြင်း
+      // Example
       if (data.user && data.token) {
         onLogin(data.user, data.token);
+      } else if (data._id && data.token) {
+        onLogin({ id: data._id, name: data.name, email: data.email, knowledgeLevel: data.knowledgeLevel }, data.token);
       }
+
     } catch (err: any) {
       console.error(err);
       // Backend က ပို့လိုက်တဲ့ Error စာသားကို ပြသခြင်း
-      setError(err.message || 'Authentication failed');
+      setError(err?.response?.data?.error || err.message || 'Authentication failed');
     } finally {
       setLoading(false);
     }

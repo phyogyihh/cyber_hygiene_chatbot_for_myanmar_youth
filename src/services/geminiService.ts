@@ -1,7 +1,9 @@
 
 import { Message, KnowledgeLevel, Attachment, MessageType, AnalysisResult, QuizData, ChatMode } from "../types";
 
-const BACKEND_URL = (import.meta as any).env?.VITE_BACKEND_URL || 'https://cyberfinalnew.onrender.com';
+//const BACKEND_URL = (import.meta as any).env?.VITE_BACKEND_URL || 'https://cyberfinalnew.onrender.com';
+// const BACKEND_URL = (window as any).VITE_BACKEND_URL || 'https://cyberfinalnew.onrender.com';
+const BACKEND_URL = 'http://localhost:5000';
 
 const getHeaders = () => {
   const token = localStorage.getItem('cyber_token');

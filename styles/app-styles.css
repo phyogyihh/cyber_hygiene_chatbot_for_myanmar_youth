@@ -1,0 +1,321 @@
+/* app-styles.css - Custom styles for Cyber Advisor components */
+
+/* Chat message specific styles */
+.max-w-full {
+  max-width: 100%;
+}
+
+.max-w-\[85\%\] {
+  max-width: 85%;
+}
+
+.min-h-\[70px\] {
+  min-height: 70px;
+}
+
+/* Chat bubble specific */
+.rounded-tr-none {
+  border-top-right-radius: 0;
+}
+
+.rounded-tl-none {
+  border-top-left-radius: 0;
+}
+
+/* Shadow utilities */
+.shadow-red-500\/50 {
+  box-shadow: 0 10px 15px -3px rgba(239, 68, 68, 0.5);
+}
+
+.shadow-cyber-500\/30 {
+  box-shadow: 0 10px 15px -3px rgba(14, 165, 233, 0.3);
+}
+
+/* Background with opacity */
+.bg-red-500\/10 {
+  background-color: rgba(239, 68, 68, 0.1);
+}
+
+.bg-white\/80 {
+  background-color: rgba(255, 255, 255, 0.8);
+}
+
+.bg-white\/5 {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.bg-white\/10 {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.bg-white\/20 {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.bg-white\/30 {
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+.bg-black\/50 {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.bg-black\/70 {
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+.bg-black\/10 {
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
+.bg-black\/30 {
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+/* Cyber background colors */
+.bg-cyber-800\/30 {
+  background-color: rgba(7, 89, 133, 0.3);
+}
+
+.bg-cyber-800\/50 {
+  background-color: rgba(7, 89, 133, 0.5);
+}
+
+.bg-cyber-700\/50 {
+  background-color: rgba(3, 105, 161, 0.5);
+}
+
+.bg-cyber-900\/20 {
+  background-color: rgba(12, 74, 110, 0.2);
+}
+
+.bg-cyber-900\/30 {
+  background-color: rgba(12, 74, 110, 0.3);
+}
+
+.bg-cyber-900\/50 {
+  background-color: rgba(12, 74, 110, 0.5);
+}
+
+/* Red background colors */
+.bg-red-900\/20 {
+  background-color: rgba(127, 29, 29, 0.2);
+}
+
+.bg-red-900\/50 {
+  background-color: rgba(127, 29, 29, 0.5);
+}
+
+/* Green background colors */
+.bg-green-900\/20 {
+  background-color: rgba(20, 83, 45, 0.2);
+}
+
+.bg-green-900\/30 {
+  background-color: rgba(20, 83, 45, 0.3);
+}
+
+/* Blue background colors */
+.bg-blue-900\/20 {
+  background-color: rgba(30, 58, 138, 0.2);
+}
+
+.bg-blue-900\/30 {
+  background-color: rgba(30, 58, 138, 0.3);
+}
+
+/* Purple background colors */
+.bg-purple-900\/20 {
+  background-color: rgba(88, 28, 135, 0.2);
+}
+
+.bg-purple-900\/30 {
+  background-color: rgba(88, 28, 135, 0.3);
+}
+
+/* Border with opacity */
+.border-red-500\/50 {
+  border-color: rgba(239, 68, 68, 0.5);
+}
+
+.border-white\/10 {
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+.border-white\/20 {
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Gradient backgrounds */
+.bg-gradient-radial {
+  background-image: radial-gradient(circle at center, var(--tw-gradient-stops));
+}
+
+/* Custom animations */
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
+
+/* Loading dots animation */
+@keyframes loading-dots {
+  0%, 80%, 100% {
+    opacity: 0;
+  }
+  40% {
+    opacity: 1;
+  }
+}
+
+/* Button states */
+.hover\:scale-110:hover {
+  transform: scale(1.1);
+}
+
+.hover\:-translate-y-0\.5:hover {
+  transform: translateY(-0.125rem);
+}
+
+.hover\:rotate-0:hover {
+  transform: rotate(0deg);
+}
+
+/* Chat input specific */
+.min-h-\[44px\] {
+  min-height: 44px;
+}
+
+/* Quiz specific styles */
+.min-h-\[500px\] {
+  min-height: 500px;
+}
+
+.min-h-\[450px\] {
+  min-height: 450px;
+}
+
+.min-h-\[550px\] {
+  min-height: 550px;
+}
+
+/* Text overflow utilities */
+.line-clamp-2 {
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.line-clamp-3 {
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+/* Smooth transitions for interactive elements */
+* {
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+/* Modal backdrop blur */
+.backdrop-blur-md {
+  backdrop-filter: blur(8px);
+}
+
+/* Custom utilities for the app */
+.ring-inset {
+  --tw-ring-inset: inset;
+}
+
+/* Custom border utilities */
+.border-l-2 {
+  border-left-width: 2px;
+}
+
+/* Avatar gradient backgrounds */
+.bg-gradient-to-br.from-slate-400.to-slate-600 {
+  background-image: linear-gradient(to bottom right, var(--color-slate-400), var(--color-slate-600));
+}
+
+.bg-gradient-to-br.from-cyber-400.to-cyber-600 {
+  background-image: linear-gradient(to bottom right, var(--color-cyber-400), var(--color-cyber-600));
+}
+
+.bg-gradient-to-br.from-blue-500.to-purple-600 {
+  background-image: linear-gradient(to bottom right, var(--color-blue-500), var(--color-purple-600));
+}
+
+/* Shadow with color */
+.shadow-cyber-500\/20 {
+  box-shadow: 0 4px 6px -1px rgba(14, 165, 233, 0.2);
+}
+
+/* Text gradient */
+.text-gradient {
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-image: linear-gradient(to right, var(--color-cyber-500), var(--color-purple-500));
+}
+
+/* Custom scrollbar for chat area */
+.chat-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.chat-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.chat-scrollbar::-webkit-scrollbar-thumb {
+  background: var(--color-slate-300);
+  border-radius: 3px;
+}
+
+.dark .chat-scrollbar::-webkit-scrollbar-thumb {
+  background: var(--color-slate-600);
+}
+
+/* Focus styles for accessibility */
+.focus-visible\:ring-2:focus-visible {
+  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);
+}
+
+/* Tooltip styles */
+.tooltip {
+  position: relative;
+}
+
+.tooltip::after {
+  content: attr(title);
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 4px 8px;
+  background-color: var(--color-slate-800);
+  color: white;
+  font-size: 12px;
+  border-radius: 4px;
+  white-space: nowrap;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.2s, visibility 0.2s;
+  z-index: 50;
+}
+
+.tooltip:hover::after {
+  opacity: 1;
+  visibility: visible;
+}

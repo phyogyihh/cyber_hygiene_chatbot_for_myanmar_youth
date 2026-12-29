@@ -1,4 +1,4 @@
-
+// types.ts
 export enum KnowledgeLevel {
   Beginner = 'Beginner',
   Intermediate = 'Intermediate',
@@ -29,10 +29,13 @@ export interface AnalysisResult {
 }
 
 export interface QuizData {
+  _id: string;
   question: string;
   options: string[];
   correctAnswerIndex: number;
   explanation: string;
+  category?: string;
+  difficulty?: string;
 }
 
 export interface Message {
@@ -42,8 +45,9 @@ export interface Message {
   content: string;
   type: MessageType;
   timestamp: number;
-  quizData?: QuizData; 
+  quizData?: QuizData;
   analysisData?: AnalysisResult;
+  attachments?: Attachment[];
 }
 
 export interface Attachment {
@@ -53,10 +57,26 @@ export interface Attachment {
   name: string;
 }
 
+// Add these interfaces to types.ts
+export interface QuizSessionState {
+  quizSessionId: string | null;
+  quizQuestions: QuizData[];
+  quizAnswers: Array<{questionId: string, selectedIndex: number, isCorrect: boolean}>;
+  currentQuizIndex: number;
+  quizFinished: boolean;
+  quizScore: {score: number, total: number} | null;
+  quizFeedback: string;
+  chatMode: ChatMode;
+}
+
 export interface ChatSession {
   id: string;
-  _id: string;
+  _id?: string;
   title: string;
-  mode: ChatMode;
+  mode?: ChatMode;
   lastUpdated: number;
+  messages: Message[];
+  quizActive?: boolean;
+  quizFinished?: boolean;
+  quizState?: QuizSessionState; // Add this
 }
